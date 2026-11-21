@@ -9,7 +9,7 @@
     <Nullable>enable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 
-    <!-- Workshop 单 DLL 需跨 Win / macOS / Linux 加载；勿 publish -r win-x64 -->
+    <!-- Workshop �?DLL 需�?Win / macOS / Linux 加载；勿 publish -r win-x64 -->
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
@@ -25,18 +25,16 @@
       <Private>false</Private>
     </Reference>
 
-    <PackageReference Include="STS2.RitsuLib" Version="0.5.18" />
+    <PackageReference Include="STS2.RitsuLib" Version="0.6.11" />
   </ItemGroup>
 
   <PropertyGroup>
-    <_Sts2GameVersion>0.111.0</_Sts2GameVersion>
+    <_Sts2GameVersion>0.113.0</_Sts2GameVersion>
   </PropertyGroup>
 
   <!--
-    只复制 manifest + dll + pck。勿把 KnowledgeDemon/ 整包复制到 mods 下：
-    ModManager 会递归扫描子目录里所有 .json 并当作 manifest，localization 会刷屏 ERROR。
-    资源应打进 KnowledgeDemon.pck（res://KnowledgeDemon/...）。
-  -->
+    只复�?manifest + dll + pck。勿�?KnowledgeDemon/ 整包复制�?mods 下：
+    ModManager 会递归扫描子目录里所�?.json 并当�?manifest，localization 会刷�?ERROR�?    资源应打�?KnowledgeDemon.pck（res://KnowledgeDemon/...）�?  -->
   <Target Name="Copy Mod" AfterTargets="PostBuildEvent" Condition="Exists('$(Sts2DataDir)/sts2.dll')">
     <PropertyGroup>
       <_ModDir>$(Sts2Dir)/mods/$(MSBuildProjectName)</_ModDir>

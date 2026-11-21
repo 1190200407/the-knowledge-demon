@@ -222,5 +222,17 @@
     "KNOWLEDGE_DEMON_CARD_TELEPATHY.title": "心灵感应",
     "KNOWLEDGE_DEMON_CARD_TELEPATHY.description": "所有盟友在这场战斗中获得你初始遗物的效果。",
     "KNOWLEDGE_DEMON_CARD_PHEROMONE_SYNCHRONIZATION.title": "信息素同步",
-    "KNOWLEDGE_DEMON_CARD_PHEROMONE_SYNCHRONIZATION.description": "获得等量于一位盟友的[gold]力量[/gold]。"
+    "KNOWLEDGE_DEMON_CARD_PHEROMONE_SYNCHRONIZATION.description": "获得等量于一位盟友的[gold]力量[/gold]。",
+    "KNOWLEDGE_DEMON_CARD_ENCORE.title": "再来一次",
+    "KNOWLEDGE_DEMON_CARD_ENCORE.description": "所有玩家选择1张[gold]手牌[/gold]复制1次。",
+    "KNOWLEDGE_DEMON_CARD_ENCORE.selectionScreenPrompt": "选择[blue]{Amount}[/blue]张牌复制。",
+    "KNOWLEDGE_DEMON_CARD_HEAR_BOTH_SIDES.title": "兼听则明",
+    "KNOWLEDGE_DEMON_CARD_HEAR_BOTH_SIDES.description": "所有盟友下1次打出牌时，你将其[gold]记录[/gold]1次。",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION.title": "记忆操控",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION.description": "所有玩家轮流选择：失去{LoseEnergy:energyIcons()}，下一位玩家获得{GainEnergy:energyIcons()}，抽1张牌；或获得{GainEnergy:energyIcons()}，抽1张牌，下一位玩家失去{LoseEnergy:energyIcons()}。",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_DISCARD.title": "丢掉记忆",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_DISCARD.description": "失去{LoseEnergy:energyIcons()}。[gold]{NextPlayer}[/gold]获得{GainEnergy:energyIcons()}，你抽1张牌。",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_RETRIEVE.title": "寻回记忆",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_RETRIEVE.description": "获得{GainEnergy:energyIcons()}，抽1张牌。[gold]{NextPlayer}[/gold]失去{LoseEnergy:energyIcons()}。",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_NEXT_PLAYER.title": "下一位玩家"
 }

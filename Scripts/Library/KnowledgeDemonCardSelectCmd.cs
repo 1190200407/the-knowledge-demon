@@ -91,11 +91,6 @@ public static class KnowledgeDemonCardSelectCmd
             return [];
         }
 
-        if (CardSelectCmd.Selector != null)
-        {
-            return await CardSelectCmd.Selector.GetSelectedCards(candidates, prefs.MinSelect, prefs.MaxSelect);
-        }
-
         uint choiceId = RunManager.Instance.PlayerChoiceSynchronizer.ReserveChoiceId(player);
         await context.SignalPlayerChoiceBegun(player, PlayerChoiceOptions.CancelPlayCardActions);
 

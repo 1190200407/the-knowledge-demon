@@ -117,5 +117,8 @@
     "KNOWLEDGE_DEMON_POWER_MECHANICAL_ASCENSION_POWER.smartDescription": "このターン、通常はプレイできない状態異常カードをプレイできる。状態異常カードをプレイするたび、カードを[blue]1[/blue]枚引く。",
     "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.title": "テレパシー",
     "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.description": "この戦闘中、味方全員があなたの初期レリックの効果を得る。",
-    "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.smartDescription": "この戦闘中、味方全員があなたの初期レリックの効果を得る。"
+    "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.smartDescription": "この戦闘中、味方全員があなたの初期レリックの効果を得る。",
+    "KNOWLEDGE_DEMON_POWER_HEAR_BOTH_SIDES_POWER.title": "兼聴則明",
+    "KNOWLEDGE_DEMON_POWER_HEAR_BOTH_SIDES_POWER.description": "次にプレイするカードは1回[gold]記録[/gold]される。",
+    "KNOWLEDGE_DEMON_POWER_HEAR_BOTH_SIDES_POWER.smartDescription": "次にプレイする[blue]{Amount}[/blue]枚のカードは、それぞれ1回[gold]記録[/gold]される。"
 }

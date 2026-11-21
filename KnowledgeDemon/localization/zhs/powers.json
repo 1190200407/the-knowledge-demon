@@ -117,5 +117,8 @@
     "KNOWLEDGE_DEMON_POWER_MECHANICAL_ASCENSION_POWER.smartDescription": "本回合你可以打出[gold]不能被打出[/gold]的状态牌，当你打出状态牌时，抽[blue]1[/blue]张牌。"
     ,"KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.title": "心灵感应",
     "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.description": "本场战斗中，所有盟友获得你的初始遗物效果。",
-    "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.smartDescription": "本场战斗中，所有盟友获得你的初始遗物效果。"
+    "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.smartDescription": "本场战斗中，所有盟友获得你的初始遗物效果。",
+    "KNOWLEDGE_DEMON_POWER_HEAR_BOTH_SIDES_POWER.title": "兼听则明",
+    "KNOWLEDGE_DEMON_POWER_HEAR_BOTH_SIDES_POWER.description": "你下1次打出牌时，将其[gold]记录[/gold]1次。",
+    "KNOWLEDGE_DEMON_POWER_HEAR_BOTH_SIDES_POWER.smartDescription": "你下[blue]{Amount}[/blue]次打出牌时，将其[gold]记录[/gold]1次。"
 }

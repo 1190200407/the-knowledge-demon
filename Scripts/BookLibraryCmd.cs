@@ -31,7 +31,8 @@ public static class BookLibraryCmd
         PlayerChoiceContext? choiceContext,
         Player player,
         CardModel card,
-        int count)
+        int count,
+        Player? cardOwner = null)
     {
         if (count <= 0 || !BookLibraryUtility.PlayerHasBookLibraryAccess(player))
         {
@@ -53,13 +54,17 @@ public static class BookLibraryCmd
             var finalTemplate = await KnowledgeDemonHook.ModifyRecordCard(player, card);
             finalTemplate = await KnowledgeDemonHook.ModifyRecordCardLate(player, card, finalTemplate);
 
-            var copy = card.CreateClone();
+            var copy = cardOwner is { } owner
+                ? card.CreateCloneForPlayer(owner)
+                : card.CreateClone();
             await CardPileCmd.AddGeneratedCardToCombat(copy, libraryPileType, player, CardPilePosition.Bottom);
 
             var recorded = copy;
             if (!RecordTemplatesMatch(card, finalTemplate))
             {
-                var replacement = finalTemplate.CreateClone();
+                var replacement = cardOwner is { } replacementOwner
+                    ? finalTemplate.CreateCloneForPlayer(replacementOwner)
+                    : finalTemplate.CreateClone();
                 var transformResult = await BookLibraryUtility.TransformCard(copy, replacement);
                 recorded = transformResult?.cardAdded ?? replacement;
             }

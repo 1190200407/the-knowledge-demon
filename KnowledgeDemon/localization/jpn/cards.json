@@ -222,5 +222,17 @@
     "KNOWLEDGE_DEMON_CARD_TELEPATHY.title": "テレパシー",
     "KNOWLEDGE_DEMON_CARD_TELEPATHY.description": "この戦闘中、味方全員があなたの初期レリックの効果を得る。",
     "KNOWLEDGE_DEMON_CARD_PHEROMONE_SYNCHRONIZATION.title": "フェロモン同調",
-    "KNOWLEDGE_DEMON_CARD_PHEROMONE_SYNCHRONIZATION.description": "対象の味方と同じ値の筋力を得る。"
+    "KNOWLEDGE_DEMON_CARD_PHEROMONE_SYNCHRONIZATION.description": "対象の味方と同じ値の筋力を得る。",
+    "KNOWLEDGE_DEMON_CARD_ENCORE.title": "アンコール",
+    "KNOWLEDGE_DEMON_CARD_ENCORE.description": "すべてのプレイヤーは[gold]手札[/gold]からカードを1枚選び、1回コピーする。",
+    "KNOWLEDGE_DEMON_CARD_ENCORE.selectionScreenPrompt": "コピーするカードを[blue]{Amount}[/blue]枚選ぶ。",
+    "KNOWLEDGE_DEMON_CARD_HEAR_BOTH_SIDES.title": "兼聴則明",
+    "KNOWLEDGE_DEMON_CARD_HEAR_BOTH_SIDES.description": "味方全員が次にカードを1回プレイした時、あなたはそれを1回[gold]記録[/gold]する。",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION.title": "記憶操作",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION.description": "すべてのプレイヤーが順番に選ぶ：{LoseEnergy:energyIcons()}を失い、次のプレイヤーは{GainEnergy:energyIcons()}を得て、カードを1枚引く；または{GainEnergy:energyIcons()}を得てカードを1枚引き、次のプレイヤーは{LoseEnergy:energyIcons()}を失う。",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_DISCARD.title": "記憶を失う",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_DISCARD.description": "{LoseEnergy:energyIcons()}を失う。[gold]{NextPlayer}[/gold]は{GainEnergy:energyIcons()}を得て、あなたはカードを1枚引く。",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_RETRIEVE.title": "記憶を取り戻す",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_RETRIEVE.description": "{GainEnergy:energyIcons()}を得てカードを1枚引き、[gold]{NextPlayer}[/gold]は{LoseEnergy:energyIcons()}を失う。",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_NEXT_PLAYER.title": "次のプレイヤー"
 }

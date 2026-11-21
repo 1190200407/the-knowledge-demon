@@ -117,5 +117,8 @@
     "KNOWLEDGE_DEMON_POWER_MECHANICAL_ASCENSION_POWER.smartDescription": "This turn, you can play Status cards that cannot normally be played. Whenever you play a Status card, draw [blue]1[/blue] card.",
     "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.title": "Telepathy",
     "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.description": "All allies gain the effect of your starting relic this combat.",
-    "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.smartDescription": "All allies gain the effect of your starting relic this combat."
+    "KNOWLEDGE_DEMON_POWER_TELEPATHY_POWER.smartDescription": "All allies gain the effect of your starting relic this combat.",
+    "KNOWLEDGE_DEMON_POWER_HEAR_BOTH_SIDES_POWER.title": "Hear Both Sides",
+    "KNOWLEDGE_DEMON_POWER_HEAR_BOTH_SIDES_POWER.description": "The next card you play is [gold]Recorded[/gold] 1 time.",
+    "KNOWLEDGE_DEMON_POWER_HEAR_BOTH_SIDES_POWER.smartDescription": "The next [blue]{Amount}[/blue] cards you play are [gold]Recorded[/gold] 1 time each."
 }

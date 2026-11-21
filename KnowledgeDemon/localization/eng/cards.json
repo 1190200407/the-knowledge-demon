@@ -222,5 +222,17 @@
     "KNOWLEDGE_DEMON_CARD_TELEPATHY.title": "Telepathy",
     "KNOWLEDGE_DEMON_CARD_TELEPATHY.description": "All allies gain the effect of your starting relic for this combat.",
     "KNOWLEDGE_DEMON_CARD_PHEROMONE_SYNCHRONIZATION.title": "Pheromone Synchronization",
-    "KNOWLEDGE_DEMON_CARD_PHEROMONE_SYNCHRONIZATION.description": "Gain Strength equal to that of an ally."
+    "KNOWLEDGE_DEMON_CARD_PHEROMONE_SYNCHRONIZATION.description": "Gain Strength equal to that of an ally.",
+    "KNOWLEDGE_DEMON_CARD_ENCORE.title": "Second Chance",
+    "KNOWLEDGE_DEMON_CARD_ENCORE.description": "All players choose 1 card in their [gold]hand[/gold] and copy it 1 time.",
+    "KNOWLEDGE_DEMON_CARD_ENCORE.selectionScreenPrompt": "Choose [blue]{Amount}[/blue] card to copy.",
+    "KNOWLEDGE_DEMON_CARD_HEAR_BOTH_SIDES.title": "Hear Both Sides",
+    "KNOWLEDGE_DEMON_CARD_HEAR_BOTH_SIDES.description": "The next time each ally plays a card, you [gold]Record[/gold] it 1 time.",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION.title": "Memory Manipulation",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION.description": "All players choose in turn: lose {LoseEnergy:energyIcons()}, the next player gains {GainEnergy:energyIcons()}, draw 1 card; or gain {GainEnergy:energyIcons()}, draw 1 card, the next player loses {LoseEnergy:energyIcons()}.",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_DISCARD.title": "Lose Memory",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_DISCARD.description": "Lose {LoseEnergy:energyIcons()}. [gold]{NextPlayer}[/gold] gains {GainEnergy:energyIcons()}, and you draw 1 card.",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_RETRIEVE.title": "Recover Memory",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_RETRIEVE.description": "Gain {GainEnergy:energyIcons()} and draw 1 card. [gold]{NextPlayer}[/gold] loses {LoseEnergy:energyIcons()}.",
+    "KNOWLEDGE_DEMON_CARD_MEMORY_MANIPULATION_NEXT_PLAYER.title": "the next player"
 }
