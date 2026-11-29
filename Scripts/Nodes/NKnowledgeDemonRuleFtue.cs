@@ -60,9 +60,10 @@ public partial class NKnowledgeDemonRuleFtue : NFtue
     private Vector2 _textPosition;
     private int _currentPage = 1;
 
+    protected override string? SeenOnShowId => _tutorialId;
+
     public override void _Ready()
-    {
-        _image = GetNode<TextureRect>("Image");
+    {        _image = GetNode<TextureRect>("Image");
         _bodyText = GetNode<MegaRichTextLabel>("Description");
         _pageCount = GetNode<MegaLabel>("PageCount");
         _header = GetNode<MegaLabel>("Header");

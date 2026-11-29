@@ -30,7 +30,7 @@ public sealed class ForbiddenLibrary : KnowledgeDemonCardModel
         new DamageVar(10m, ValueProp.Move),
         new CalculationBaseVar(0m),
         new CalculationExtraVar(1m),
-        new CalculatedVar(CalculatedHitsKey).WithMultiplier((card, _) =>
+        new CalculatedHitCountVar(CalculatedHitsKey).WithMultiplier((card, _) =>
             BookLibraryUtility.TryGetLibraryPile(card.Owner)?.Cards.Count ?? 0),
     ];
 

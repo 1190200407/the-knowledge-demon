@@ -71,7 +71,10 @@ internal static class TransformOptionUtility
                 ModelDb.CardPool<KnowledgeDemonCardPool>()
                     .GetUnlockedCards(player.UnlockState, player.RunState.CardMultiplayerConstraint)
                     .Concat(tokenStatusCards))
-            .Where(card => card.Type == CardType.Status && !IsInfinite(card));
+            .Where(card => card.Type == CardType.Status
+                && !IsInfinite(card)
+                && card is not MemoryManipulationDiscard
+                && card is not MemoryManipulationRetrieve);
     }
 
     internal static bool IsKnowledgeDemonStatusCard(CardModel card) =>

@@ -6,6 +6,7 @@ using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Hooks;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
@@ -30,7 +31,11 @@ public sealed class Slap : KnowledgeDemonCardModel
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(7m, ValueProp.Move),
-        ModCardVars.Computed("Repeat", 1m, card => GetHitCount(card)),
+        ModCardVars.Computed(
+            "Repeat",
+            1m,
+            card => GetHitCount(card),
+            (card, _, _, runGlobalHooks) => GetHitCountPreview(card, runGlobalHooks)),
     ];
 
     public Slap()
@@ -56,6 +61,17 @@ public sealed class Slap : KnowledgeDemonCardModel
     protected override void OnUpgrade()
     {
         AddKeyword(CardKeyword.Retain);
+    }
+
+    private static decimal GetHitCountPreview(CardModel? source, bool runGlobalHooks)
+    {
+        var hits = GetHitCount(source);
+        if (!runGlobalHooks || source is not { CombatState: { } combatState })
+        {
+            return hits;
+        }
+
+        return Hook.ModifyAttackHitCount(combatState, DamageCmd.Attack(0m).FromCard(source, null), (int)hits);
     }
 
     private static decimal GetHitCount(CardModel? source)

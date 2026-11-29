@@ -20,9 +20,11 @@ public sealed class ThreeHeadsSixArms : KnowledgeDemonCardModel
     private const decimal EnchantmentAmount = 2m;
 
     protected override IEnumerable<IHoverTip> AdditionalHoverTips =>
-        IsUpgraded
-            ? HoverTipFactory.FromEnchantment<Adroit>(2).Concat(HoverTipFactory.FromEnchantment<Momentum>(2))
-            : HoverTipFactory.FromEnchantment<Nimble>(2).Concat(HoverTipFactory.FromEnchantment<Sharp>(2));
+        new IHoverTip[] { KnowledgeDemonKeywordHoverTips.FromMaterializeKeyword() }
+            .Concat(
+                IsUpgraded
+                    ? HoverTipFactory.FromEnchantment<Adroit>(2).Concat(HoverTipFactory.FromEnchantment<Momentum>(2))
+                    : HoverTipFactory.FromEnchantment<Nimble>(2).Concat(HoverTipFactory.FromEnchantment<Sharp>(2)));
 
     public ThreeHeadsSixArms()
         : base(EnergyCostValue, TypeValue, RarityValue, TargetTypeValue, ShouldShowInCardLibraryValue)

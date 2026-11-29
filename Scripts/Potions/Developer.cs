@@ -18,7 +18,7 @@ public sealed class Developer : KnowledgeDemonPotionModel
 {
     private const int materializeCount = 1;
 
-    public override PotionRarity Rarity => PotionRarity.Rare;
+    public override PotionRarity Rarity => PotionRarity.Uncommon;
 
     public override PotionUsage Usage => PotionUsage.CombatOnly;
 

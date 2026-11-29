@@ -26,6 +26,7 @@ public sealed class MomentumSigilCharm : KnowledgeDemonCardModel
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(3m, ValueProp.Move),
+        new HitCountVar(HitCount),
         new DynamicVar("Increase", 1m),
     ];
 
@@ -48,7 +49,7 @@ public sealed class MomentumSigilCharm : KnowledgeDemonCardModel
     {
         await KnowledgeDemon.WithKnowledgeDemonAttackAnim(
             DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-                .WithHitCount(HitCount)
+                .WithHitCount(DynamicVars.HitCount.IntValue)
                 .FromCard(this, cardPlay)
                 .TargetingRandomOpponents(CombatState!),
             Owner.Character,

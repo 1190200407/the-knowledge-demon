@@ -32,7 +32,7 @@ public sealed class Pandora : KnowledgeDemonCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [
         new DamageVar(3m, ValueProp.Move),
-        new RepeatVar(2),
+        new HitCountVar("Repeat", 2),
     ];
 
     private decimal ExtraDamage
@@ -76,7 +76,7 @@ public sealed class Pandora : KnowledgeDemonCardModel
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
         await KnowledgeDemon.WithKnowledgeDemonAttackAnim(
             DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-                .WithHitCount(DynamicVars.Repeat.IntValue)
+                .WithHitCount(DynamicVars["Repeat"].IntValue)
                 .FromCard(this, cardPlay)
                 .Targeting(cardPlay.Target),
             Owner.Character,
@@ -93,7 +93,7 @@ public sealed class Pandora : KnowledgeDemonCardModel
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Repeat.UpgradeValueBy(1m);
+        DynamicVars["Repeat"].UpgradeValueBy(1m);
     }
 
     private static decimal GetAttackCardDamage(

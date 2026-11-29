@@ -1,8 +1,10 @@
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Combat.History.Entries;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Nodes.CommonUi;
 using STS2RitsuLib.Keywords;
 
 namespace ComicChess.KnowledgeDemon;
@@ -214,10 +216,20 @@ public static class KnowledgeDemonUniqueUtility
 
     private static void PreserveUpgradeLevel(CardModel source, CardModel replacement)
     {
-        while (replacement.CurrentUpgradeLevel < source.CurrentUpgradeLevel && replacement.IsUpgradable)
+        // 走公开的 CardCmd.Upgrade，避免直接调用 CardModel.UpgradeInternal：
+        // 该方法的签名在 0.113.1（UpgradeInternal(bool)）与 0.114（UpgradeInternal()）之间不同，
+        // 直接调用会在版本不匹配时抛 MissingMethodException，导致出牌动作中断、卡牌黏在空中。
+        var guard = 0;
+        while (replacement.CurrentUpgradeLevel < source.CurrentUpgradeLevel
+               && replacement.IsUpgradable
+               && guard++ < 16)
         {
-            replacement.UpgradeInternal();
-            replacement.FinalizeUpgradeInternal();
+            var before = replacement.CurrentUpgradeLevel;
+            CardCmd.Upgrade(replacement, CardPreviewStyle.None);
+            if (replacement.CurrentUpgradeLevel == before)
+            {
+                break;
+            }
         }
     }
 
@@ -234,8 +246,7 @@ public static class KnowledgeDemonUniqueUtility
             return;
         }
 
-        replacement.EnchantInternal(clonedEnchantment, clonedEnchantment.Amount);
-        clonedEnchantment.ModifyCard();
+        CardCmd.Enchant(clonedEnchantment, replacement, clonedEnchantment.Amount);
     }
 
 }

@@ -1,4 +1,4 @@
-﻿{
+{
     "KNOWLEDGE_DEMON_CARD_STRIKE_KNOWLEDGE_DEMON.title": "打击",
     "KNOWLEDGE_DEMON_CARD_STRIKE_KNOWLEDGE_DEMON.description": "造成{Damage:diff()}点伤害。",
     "KNOWLEDGE_DEMON_CARD_ENCHANT_STRIKE.title": "附魔打击",
@@ -22,7 +22,7 @@
     "KNOWLEDGE_DEMON_CARD_INFORMATION_SEARCH.title": "信息搜寻",
     "KNOWLEDGE_DEMON_CARD_INFORMATION_SEARCH.description": "抽{Cards:diff()}张牌。",
     "KNOWLEDGE_DEMON_CARD_CROSS_SIGIL_CHARM.title": "十字咒文",
-    "KNOWLEDGE_DEMON_CARD_CROSS_SIGIL_CHARM.description": "造成{Damage:diff()}点伤害2次。",
+    "KNOWLEDGE_DEMON_CARD_CROSS_SIGIL_CHARM.description": "造成{Damage:diff()}点伤害{HitCount:choose(2):两次|{HitCount:diff()}次}。",
     "KNOWLEDGE_DEMON_CARD_LAVISH_TAKING_CHARM.title": "豪取之咒",
     "KNOWLEDGE_DEMON_CARD_LAVISH_TAKING_CHARM.description": "造成{Damage:diff()}点伤害。给予{VulnerablePower:diff()}点[gold]易伤[/gold]。被[gold]记录[/gold]时，[gold]变化[/gold]为[gold]{IfUpgraded:show:拒绝之咒+|拒绝之咒}[/gold]。",
     "KNOWLEDGE_DEMON_CARD_REFUSAL_CHARM.title": "拒绝之咒",
@@ -55,7 +55,7 @@
     "KNOWLEDGE_DEMON_CARD_PURIFIED_MIND.description": "从[gold]手牌[/gold]或[gold]藏书库[/gold]中选择1张牌，消耗其所有同名牌。每消耗1张，获得{Block:diff()}点[gold]格挡[/gold]。",
     "KNOWLEDGE_DEMON_CARD_PURIFIED_MIND.selectionScreenPrompt": "选择[blue]{Amount}[/blue]张牌。",
     "KNOWLEDGE_DEMON_CARD_MOMENTUM_SIGIL_CHARM.title": "动量咒文",
-    "KNOWLEDGE_DEMON_CARD_MOMENTUM_SIGIL_CHARM.description": "对随机敌人造成{Damage:diff()}点伤害3次。使这张牌的攻击数值+{Increase:diff()}。",
+    "KNOWLEDGE_DEMON_CARD_MOMENTUM_SIGIL_CHARM.description": "对随机敌人造成{Damage:diff()}点伤害{HitCount:choose(3):三次|{HitCount:diff()}次}。使这张牌的攻击数值+{Increase:diff()}。",
     "KNOWLEDGE_DEMON_CARD_MENTAL_STRIKE.title": "精神打击",
     "KNOWLEDGE_DEMON_CARD_MENTAL_STRIKE.description": "从[gold]手牌[/gold]或[gold]藏书库[/gold]中丢弃最多{Cards:diff()}张牌，每丢弃1张，对随机敌人造成{Damage:diff()}点伤害。",
     "KNOWLEDGE_DEMON_CARD_MENTAL_STRIKE.selectionScreenPrompt": "选择最多[blue]{Amount}[/blue]张[gold]手牌[/gold]或[gold]藏书库[/gold]中的牌[gold]丢弃[/gold]。",

@@ -25,6 +25,7 @@ public sealed class CrossSigilCharm : KnowledgeDemonCardModel
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(4m, ValueProp.Move),
+        new HitCountVar(hitCount),
     ];
 
     public CrossSigilCharm()
@@ -37,7 +38,7 @@ public sealed class CrossSigilCharm : KnowledgeDemonCardModel
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
         await KnowledgeDemon.WithKnowledgeDemonAttackAnim(
             DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-                .WithHitCount(hitCount)
+                .WithHitCount(DynamicVars.HitCount.IntValue)
                 .FromCard(this, cardPlay)
                 .Targeting(cardPlay.Target),
             Owner.Character,

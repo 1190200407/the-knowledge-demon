@@ -5,6 +5,7 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Modding;
 using STS2RitsuLib;
 using STS2RitsuLib.CardPiles;
+using STS2RitsuLib.CardTags;
 using STS2RitsuLib.Content;
 using STS2RitsuLib.Interop;
 using STS2RitsuLib.Keywords;
@@ -28,6 +29,7 @@ public class Entry
 	{
 		var assembly = Assembly.GetExecutingAssembly();
 		RitsuLibFramework.EnsureGodotScriptsRegistered(assembly, Logger);
+		KnowledgeDemonFontCompat.Apply();
 		ModTypeDiscoveryHub.RegisterModAssembly(ModId, assembly);
 		KnowledgeDemonTelemetry.Register();
 		KnowledgeDemonModSettingsPage.Register();
@@ -85,6 +87,9 @@ public class Entry
 				},
 			}
 		).PileType;
+
+		var cardTagRegistry = ModCardTagRegistry.For(ModId);
+		cardTagRegistry.RegisterOwned("library");
 
 		var keywordRegistry = ModKeywordRegistry.For(ModId);
 		keywordRegistry.RegisterCardKeywordOwnedByLocNamespace(

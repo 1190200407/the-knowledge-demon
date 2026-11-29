@@ -32,7 +32,7 @@ public sealed class FinalSolution : KnowledgeDemonCardModel
         new DamageVar(6m, ValueProp.Move),
         new CalculationBaseVar(0m),
         new CalculationExtraVar(1m),
-        new CalculatedVar(CalculatedHitsKey).WithMultiplier(static (card, _) =>
+        new CalculatedHitCountVar(CalculatedHitsKey).WithMultiplier(static (card, _) =>
             CombatManager.Instance.History.Entries
                 .OfType<CardGeneratedEntry>()
                 .Count(entry => entry.Creator == card.Owner && entry.HappenedThisTurn(card.CombatState))),
